@@ -400,6 +400,10 @@ def build_agent_options(
         else:
             servers[name] = spec
     return ClaudeAgentOptions(
+        # Use the native-install launcher (tracks the latest Claude Code) instead of
+        # the SDK's bundled CLI, whose baked-in default model can be retired. Full
+        # path because the first `claude` on PATH is a mise shim that fails here.
+        cli_path=Path.home() / ".local/bin/claude",
         mcp_servers=servers,
         allowed_tools=[f"mcp__{name}" for name in servers],
         strict_mcp_config=True,
