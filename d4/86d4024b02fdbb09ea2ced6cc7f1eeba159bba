@@ -1,0 +1,22 @@
+daemon/mcp_server.py
+  s_5728a8369bbd02::t_740abe29f786b0 403-406
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d486d4024b02fdbb09ea2ced6cc7f1eeba159bba",
+  "prompts": {},
+  "sessions": {
+    "s_5728a8369bbd02": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d0522680-e9ab-4fc4-99ba-fd06fe40f488",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Richard Pon <richardpon-headway@users.noreply.github.com>",
+      "custom_attributes": {
+        "runtime": "local"
+      }
+    }
+  }
+}
